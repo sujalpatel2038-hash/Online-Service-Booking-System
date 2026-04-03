@@ -1,17 +1,20 @@
-# project2
+# Online Service Booking System
 
-A new Flutter project.
+Online Service Booking System is a company project developed to manage and streamline service bookings, including customers, workers, and services through a user-friendly platform.
 
-## Getting Started
+## 🚀 Features
+- Service booking system
+- Customer management
+- Worker management
+- Admin dashboard
+- Real-time booking updates
 
-This project is a starting point for a Flutter application.
+## 🛠️ Technologies Used
+- Flutter (Frontend)
+- ASP.NET Web API (Backend)
+- SQL Server (Database)
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Description
+This system allows customers to book services easily, while admins can manage users, services, and workers efficiently.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
